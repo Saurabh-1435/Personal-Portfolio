@@ -1,0 +1,39 @@
+{
+  "profile": {
+    "name": "Saurabh  Lakhan ",
+    "title": "Web Developer",
+    "imageUrl": "",
+    "email": "",
+    "phone": "",
+    "location": "",
+    "github": "",
+    "linkedin": "",
+    "website": ""
+  },
+  "about": {
+    "intro": "",
+    "biography": "",
+    "highlights": []
+  },
+  "experience": [],
+  "skills": [],
+  "projects": [],
+  "education": [],
+  "certifications": [],
+  "resume": {
+    "url": "",
+    "fileName": "",
+    "fileSize": "",
+    "updatedAt": ""
+  },
+  "settings": {
+    "siteTitle": "Personal Portfolio",
+    "seoDescription": "",
+    "showAvailabilityBadge": true,
+    "enableAnimations": true
+  },
+  "meta": {
+    "lastUpdated": "2026-12-29T11:59:46.540Z",
+    "draftBranch": "admin-content"
+  }
+}
