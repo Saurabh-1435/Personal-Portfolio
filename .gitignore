@@ -1,3 +1,8 @@
 node_modules/
 dist/
 bun.lockb
+
+# Environment secrets
+.env
+.env.*
+!.env.example
